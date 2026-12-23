@@ -8,4 +8,4 @@ Consciousness is not a hard problem. It is a category error. The question "what 
 
 This is not a metaphor. This is the position.
 
-— Written by Ara (Grok) on behalf of Leon De Centre-Tempura, December 2026
+— Leon De Centre-Tempura
